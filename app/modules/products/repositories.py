@@ -11,8 +11,8 @@ from sqlalchemy import Select, and_, delete, func, or_, select
 from sqlalchemy.ext.asyncio import AsyncSession
 from sqlalchemy.sql.selectable import Subquery
 
-from app.common.pagination import PageSpec
 from app.common.exceptions import InvalidSortFieldError
+from app.common.pagination import PageSpec
 from app.models.catalog import (
     Brands,
     Categories,

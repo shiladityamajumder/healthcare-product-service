@@ -3,8 +3,8 @@
 from fastapi import APIRouter
 
 from app.modules.inventory.routes import router as inventory_router
-from app.modules.products.routes import router as product_router
 from app.modules.pricing.routes import router as pricing_router
+from app.modules.products.routes import router as product_router
 from app.modules.references.routes import router as reference_router
 from app.modules.warehouses.routes import router as warehouse_router
 
