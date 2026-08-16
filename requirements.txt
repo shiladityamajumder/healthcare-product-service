@@ -1,0 +1,8 @@
+# Production runtime dependencies
+fastapi>=0.128,<1
+uvicorn[standard]>=0.38,<1
+pydantic>=2.13,<3
+pydantic-settings>=2.14,<3
+SQLAlchemy[asyncio]>=2.0.50,<2.1
+asyncpg>=0.30,<1
+tzdata
