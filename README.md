@@ -1,5 +1,21 @@
 # Healthcare Product Service
 
+## Documentation map
+
+- [API reference](docs/API.md)
+- [Architecture](docs/ARCHITECTURE.md)
+- [Deployment runbook](docs/DEPLOYMENT_RUNBOOK.md)
+- [Environment template](.env.example)
+
+## Technology and operational log
+
+Python 3.12+, FastAPI, Pydantic 2, SQLAlchemy 2 async, asyncpg, PostgreSQL, Docker, and structured logging are used here.
+
+```text
+INFO service_started service=healthcare-product-service environment=production
+INFO request_completed method=GET path=/api/v1/products status_code=200 request_id=<uuid>
+```
+
 A standalone FastAPI service for healthcare product catalogue, reference data, warehouse inventory, availability, locations, effective-dated prices, and product-related operations. It is designed to run behind an API gateway and to use the PostgreSQL schema owned and migrated by the separate `healthcare_db` repository.
 
 ## Main features

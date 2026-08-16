@@ -1,5 +1,11 @@
+# Local secrets; keep only the safe template tracked.
 .env
+.env.*
+!.env.example
+
+# Python environments, caches, reports, and build output.
 .venv/
+venv/
 __pycache__/
 *.py[cod]
 .pytest_cache/
@@ -9,3 +15,12 @@ __pycache__/
 htmlcov/
 dist/
 build/
+*.egg-info/
+
+# Runtime logs and editor/OS metadata.
+logs/
+*.log
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
