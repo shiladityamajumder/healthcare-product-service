@@ -21,7 +21,7 @@ Local stack:
 docker compose up --build
 ```
 
-The Compose PostgreSQL instance is not automatically migrated. Apply `healthcare_db` migrations separately.
+The Compose file starts only the product API. Provision PostgreSQL separately and apply `healthcare_db` migrations before starting the service.
 
 ## Recommended runtime settings
 

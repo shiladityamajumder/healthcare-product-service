@@ -146,13 +146,13 @@ Documentation URLs:
 
 ## Docker
 
-The bundled PostgreSQL container is for local development only. It starts an empty database; the `healthcare_db` migrations must still be applied before readiness succeeds.
+The Compose file starts only the product API. PostgreSQL must be provisioned separately and must already contain the migrations owned by `healthcare_db` before readiness succeeds.
 
 ```bash
 docker compose up --build
 ```
 
-To use an existing migrated database, set `DATABASE_URL` in `.env` and either remove the local `postgres` dependency or use an override file.
+Set `DATABASE_URL` in `.env` to a migrated PostgreSQL database reachable from the API container.
 
 ## Quality commands
 
